@@ -1,6 +1,6 @@
 # 🧮 NLI Annotation Progress Report
 
-Updated: Wed, 30 Dec 2026 13:27:38 GMT
+Updated: Thu, 31 Dec 2026 13:42:33 GMT
 
 | Language | Annotated | Total | Progress |
 |-----------|------------|--------|-----------|
